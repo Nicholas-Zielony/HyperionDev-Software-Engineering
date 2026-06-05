@@ -1,0 +1,71 @@
+M01T01 - Pseudocode
+
+NOTE: 	Comments regarding the code / structure will be preceeded by "//", e.g.
+	// This is a comment
+	Code here						// This is another comment
+
+
+
+1. Repeating positive number pseudocode:
+
+set "high_number" to 0
+set "current_number" to 1					// Initialized value, can be any non-zero number
+while "current_number" is not equal to 0			// While loop will exit when a value of 0 is entered
+	request numerical input from user			// Assume that that input field doesn't allow letters or special characters
+	if input is not less than zero				// Will continue if input is not negative, otherwise will ask for input again
+		store input in "current_number"
+		if "current_number" is greater than "high_number"
+			set "high_number" to value of "current_number"
+print out "high_number"
+
+
+
+2. Input name and hello world:
+
+request user input their first name
+store input in "first_name"
+print out "first_name" and " " and "Hello, World"		// This " " is for user readability
+
+
+
+3. Abitrary integer average:
+
+// number list can be of any length
+check amount of integers in list				// how many integers are in the list
+if integer list amount is greater than 0
+	store amount in "list_size"
+	set "list_position" to 0				// list starts at position 0
+	set "list_sum" to 0
+	while "list_position" is less than "list_size"
+		read integer at "list_position" position	// e.g. a value of 2 reads the 3rd item
+		add integer to "list_sum"
+		increment "list_position"
+	divide "list_sum" by "list_size"			// Gets the average value
+	returns "list_sum"
+else								// If list size is 0, i.e. empty
+	print out "list is empty."
+
+
+
+4. Grocery list to get:						// At this point I realised my pseudocode was becoming more like regular code.
+								// I tried to abstract it more and thus make it more readable
+get grocery list
+for each item in grocery list					// will move onto the next item when finished
+	if item is bought already
+		remove item from list
+	else
+		while item is earlier in the alphabet		// keeps checking the item above it if it should be earlier alphabetically
+			swap item and previous item in list
+print each item in grocery list					// Grocery list should now be alphabeically sorted and not include items already bought
+
+			
+
+5. Flowchart to pseudocode conversion:
+
+read and store "X"
+read and store "Y"
+set variable "S" to the sum of "X" plus "Y"
+set variable "A" to "S" divided by 2
+set variable "P" to "X" multiplied by "Y"
+print "S" and "A" and "P"					// I assume "write" on the flowchart means to print out
+
